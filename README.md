@@ -1,5 +1,7 @@
 # Study Timer
 
+> 🌐 **在线访问**：[https://a0912279821-spec.github.io/study-timer/](https://a0912279821-spec.github.io/study-timer/)
+
 一个使用原生 HTML、CSS、JavaScript 制作的学习计时器，适合大一计算机学生练习前端开发。
 
 ## 已完成的计时功能
