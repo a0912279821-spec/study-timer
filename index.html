@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="一个简单的学习计时器">
+    <title>Study Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <h1>Study Timer</h1>
+            <p>一个简单的学习计时器</p>
+        </header>
+
+        <main>
+            <div class="timer-card">
+                <div class="timer-display">
+                    <span class="timer-text" id="timer">00:00:00</span>
+                </div>
+
+                <div class="timer-controls">
+                    <button class="btn btn-start" id="btnStart">开始</button>
+                    <button class="btn btn-pause" id="btnPause">暂停</button>
+                    <button class="btn btn-reset" id="btnReset">重置</button>
+                </div>
+
+                <div class="session-info">
+                    <p>今日学习次数：<span id="sessionCount">0</span></p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built by Jerry</p>
+        </footer>
+    </div>
+</body>
+</html>
