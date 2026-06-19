@@ -5,6 +5,7 @@
  * - 开始 / 暂停 / 重置计时
  * - 计时显示（HH:MM:SS）
  * - 今日学习次数统计
+ * - 按钮状态管理
  */
 
 (function () {
@@ -58,6 +59,9 @@
             seconds += 1;
             updateDisplay();
         }, 1000);
+
+        // 禁用开始按钮，防止重复点击
+        btnStart.disabled = true;
     }
 
     /**
@@ -68,6 +72,9 @@
             clearInterval(timerId);
             timerId = null;
         }
+
+        // 恢复开始按钮
+        btnStart.disabled = false;
     }
 
     /**
@@ -76,14 +83,18 @@
     function resetTimer() {
         // 先暂停
         pauseTimer();
+
         // 如果计过时，记为一次有效学习
         if (seconds > 0) {
             sessionCount += 1;
             sessionCountEl.textContent = sessionCount;
         }
+
         // 清零
         seconds = 0;
         updateDisplay();
+
+        // 开始按钮已在 pauseTimer 中恢复，无需重复操作
     }
 
     // 绑定按钮事件

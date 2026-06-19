@@ -93,6 +93,12 @@ header p {
     outline-offset: 3px;
 }
 
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
 .btn-start {
     background: var(--accent);
     color: #ffffff;
